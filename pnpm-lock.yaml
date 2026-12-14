@@ -27,8 +27,8 @@ importers:
         specifier: ^1.0.9
         version: 1.0.9(next@15.5.29(@types/node@20.11.17)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       geist:
-        specifier: 1.2.2
-        version: 1.2.2(next@15.5.29(@types/node@20.11.17)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: 1.10.0
+        version: 1.10.0(next@15.5.29(@types/node@20.11.17)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       next:
         specifier: ^15.5.29
         version: 15.5.29(@types/node@20.11.17)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -542,10 +542,13 @@ packages:
   function-bind@1.1.2:
     resolution: {integrity: sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==}
 
-  geist@1.2.2:
-    resolution: {integrity: sha512-uRDrxhvdnPwWJmh+K5+/5LXSKwvJzaYCl9tDXgiBi4hj7hB4K7+n/WLcvJMFs5btvyn0r9OSwCd1s6CmqAsxEw==}
+  geist@1.10.0:
+    resolution: {integrity: sha512-se//HRh8eqvCv5jtWppNgmtAegg9tDHEfLJJcd7uJTDD0PLNwD3HcLQISGXzksmKGEEqSOK2mAxU3foHLI1fjQ==}
     peerDependencies:
-      next: '>=13.2.0 <15'
+      next: '>=13.2.0'
+    peerDependenciesMeta:
+      next:
+        optional: true
 
   hasown@2.0.1:
     resolution: {integrity: sha512-1/th4MHjnwncwXsIW6QMzlvYL9kG5e/CpVvLRZe4XPa8TOUNbCELqmvhDmnkNsAjwaG4+I8gJJL0JBvTTLO9qA==}
@@ -1400,8 +1403,8 @@ snapshots:
 
   function-bind@1.1.2: {}
 
-  geist@1.2.2(next@15.5.29(@types/node@20.11.17)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
-    dependencies:
+  geist@1.10.0(next@15.5.29(@types/node@20.11.17)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    optionalDependencies:
       next: 15.5.29(@types/node@20.11.17)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   hasown@2.0.1:
