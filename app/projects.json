@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reckon",
+    "title": "Reckon",
+    "summary": "I built a Mac menu bar app to start a timer from a task and turn the recorded intervals into a report.",
+    "url": "https://github.com/zachariahmagee/reckon",
+    "group": "Tools I use",
+    "visible": true
+  },
+  {
+    "id": "job-scanner",
+    "title": "Job scanner",
+    "summary": "I wrote a script that checks employer job boards, filters openings by role and location, and marks recent matches.",
+    "url": "https://github.com/zachariahmagee/job-scanner",
+    "group": "Tools I use",
+    "visible": true
+  },
+  {
+    "id": "viewpoint",
+    "title": "ViewPoint",
+    "summary": "Desktop app and WayPoint licensing backend (Go, PostgreSQL)",
+    "url": "https://docs.voidloop.com/viewpoint/",
+    "group": "VoidLoop",
+    "visible": true
+  },
+  {
+    "id": "signalcore",
+    "title": "SignalCore",
+    "summary": "DSP library for Arduino",
+    "url": "https://github.com/VoidLoopers/SignalCore",
+    "group": "VoidLoop",
+    "visible": true
+  },
+  {
+    "id": "viewpoint-arduino",
+    "title": "ViewPoint Arduino library",
+    "summary": "Device library",
+    "url": "https://github.com/VoidLoopers/ViewPoint",
+    "group": "VoidLoop",
+    "visible": true
+  },
+  {
+    "id": "docs",
+    "title": "VoidLoop documentation",
+    "summary": "Guides and tutorials",
+    "url": "https://docs.voidloop.com/",
+    "group": "VoidLoop",
+    "visible": true
+  }
+]
